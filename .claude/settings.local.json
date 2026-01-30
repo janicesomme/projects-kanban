@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(npm audit fix:*)",
+      "Bash(npx tailwindcss:*)",
+      "Bash(npm exec:*)",
+      "Bash(npm run build:*)",
+      "Bash(cd:*)",
+      "Bash(ls:*)",
+      "Bash(npm run lint)",
+      "Bash(for f in src/components/{Toast,IdeaForm,IdeaSidebar,IdeaDetailView,IdeaFormModal}.tsx)",
+      "Bash(do wc -l \"$f\")",
+      "Bash(done)",
+      "Bash(timeout 5 npm run preview:*)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\crm22\\MY\\ PROJECTS\\ KANBAN\\idea-kanban"
+    ]
+  }
+}
